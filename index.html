@@ -1,167 +1,21 @@
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#080b09">
-  <meta name="description" content="MD AMIT HASAN - RONY TRADING WORLD. Explore Crypto and Precious Metals Markets.">
-  <title>RONY TRADING WORLD | MD AMIT HASAN</title>
+@media(max-width:900px){
+  .assets{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:14px;
+  }
+  nav a{margin-left:10px}
+}
 
-  <style>
-    *{margin:0;padding:0;box-sizing:border-box}
-    html{scroll-behavior:smooth}
-    body{
-      background:#080b09;color:#f5f5f0;
-      font-family:Arial,sans-serif;
-    }
-    header{
-      display:flex;justify-content:space-between;
-      align-items:center;padding:22px 7%;
-      border-bottom:1px solid #b99a4933;
-      position:sticky;top:0;background:#080b09ee;
-      z-index:10;backdrop-filter:blur(12px);
-    }
-    .logo{color:#d8b65c;font-weight:bold;font-size:20px}
-    nav a{color:#ddd;text-decoration:none;margin-left:20px;font-size:13px}
-    .hero{
-      min-height:85vh;display:flex;flex-direction:column;
-      justify-content:center;align-items:center;text-align:center;
-      padding:40px 20px;
-      background:radial-gradient(ellipse at center,#263d2a55,transparent 65%);
-    }
-    .tag{color:#d8b65c;letter-spacing:4px;font-size:12px}
-    h1{font-size:clamp(38px,8vw,78px);margin:24px 0}
-    h1 span{color:#d8b65c}
-    .hero p{color:#aaa;line-height:1.8;max-width:600px}
-    .btn{
-      display:inline-block;margin:25px 7px;padding:14px 25px;
-      border:1px solid #d8b65c;border-radius:5px;
-      text-decoration:none;color:#d8b65c;font-weight:bold;
-    }
-    .btn.primary{background:#d8b65c;color:#080b09}
-    section{padding:75px 7%}
-    .heading{text-align:center;margin-bottom:40px}
-    .heading h2{font-size:32px;color:#d8b65c}
-    .heading p{color:#999;margin-top:12px}
-    .assets{
-      display:grid;grid-template-columns:repeat(4,1fr);
-      gap:18px;
-    }
-    .card{
-      padding:28px 18px;text-align:center;
-      background:linear-gradient(145deg,#18221b,#101411);
-      border:1px solid #b99a4944;border-radius:12px;
-      transition:.3s;
-    }
-    .card:hover{transform:translateY(-8px);border-color:#d8b65c}
-    .coin{font-size:43px;margin-bottom:18px}
-    .card h3{color:#e4c66d;margin-bottom:10px}
-    .card p{color:#aaa;font-size:13px;min-height:35px}
-    .market-status{color:#75d99a;font-size:12px;margin-top:15px}
-    .about{
-      max-width:750px;margin:auto;text-align:center;
-      line-height:2;color:#bbb;
-    }
-    .about h2{color:#d8b65c;margin-bottom:20px}
-    footer{
-      text-align:center;padding:35px 15px;
-      border-top:1px solid #b99a4933;color:#888;
-    }
-    @media(max-width:650px){
-      header{padding:18px 5%}
-      nav a{margin-left:9px;font-size:11px}
-      .logo{font-size:15px}
-      .assets{grid-template-columns:repeat(2,1fr)}
-      section{padding:55px 5%}
-    }
-  </style>
-</head>
-
-<body>
-
-<header>
-  <div class="logo">RONY TRADING WORLD</div>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#markets">Markets</a>
-    <a href="#about">About</a>
-  </nav>
-</header>
-
-<main>
-  <section class="hero" id="home">
-    <div class="tag">WELCOME TO MY TRADING WORLD</div>
-    <h1>TRADE THE <span>FUTURE</span></h1>
-    <p>
-      Welcome to RONY TRADING WORLD.
-      Explore Cryptocurrency and Precious Metals Markets
-      with MD AMIT HASAN.
-    </p>
-    <div>
-      <a class="btn primary" href="#markets">EXPLORE MARKETS</a>
-      <a class="btn" href="#about">ABOUT TRADER</a>
-    </div>
-  </section>
-
-  <section id="markets">
-    <div class="heading">
-      <h2>OUR MARKETS</h2>
-      <p>Explore Digital Assets & Precious Metals</p>
-    </div>
-
-    <div class="assets">
-      <div class="card">
-        <div class="coin">₿</div>
-        <h3>BITCOIN</h3>
-        <p>BTC / USDT</p>
-        <div class="market-status">Market Preview</div>
-        <a class="btn" href="https://www.binance.com/en/trade/BTC_USDT">TRADE</a>
-      </div>
-
-      <div class="card">
-        <div class="coin">◆</div>
-        <h3>ETHEREUM</h3>
-        <p>ETH / USDT</p>
-        <div class="market-status">Market Preview</div>
-        <a class="btn" href="https://www.binance.com/en/trade/ETH_USDT">TRADE</a>
-      </div>
-
-      <div class="card">
-        <div class="coin">🥇</div>
-        <h3>GOLD</h3>
-        <p>XAU / Gold</p>
-        <div class="market-status">Provider Link Pending</div>
-      </div>
-
-      <div class="card">
-        <div class="coin">🥈</div>
-        <h3>SILVER</h3>
-        <p>XAG / Silver</p>
-        <div class="market-status">Provider Link Pending</div>
-      </div>
-    </div>
-  </section>
-
-  <section id="about">
-    <div class="about">
-      <h2>ABOUT THE TRADER</h2>
-      <h3>MD AMIT HASAN</h3>
-      <p>
-        Welcome to my personal trading portfolio.
-        RONY TRADING WORLD is my digital platform
-        for Cryptocurrency and Precious Metals market exploration.
-        Trading insights and market information will be published here.
-      </p>
-      <a class="btn" href="https://www.binance.com/">BINANCE EXCHANGE</a>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <p>© 2026 RONY TRADING WORLD | MD AMIT HASAN</p>
-  <p>Market information is for educational purposes only.</p>
-</footer>
-
-</body>
-</html>
+@media(max-width:420px){
+  .assets{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:10px;
+  }
+  .card{padding:20px 10px}
+  .card h3{font-size:17px}
+  .card p{font-size:12px}
+  .coin{font-size:36px}
+  header{padding:16px 4%}
+  .logo{font-size:13px}
+}
