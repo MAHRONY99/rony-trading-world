@@ -1,21 +1,254 @@
 
-@media(max-width:900px){
-  .assets{
-    grid-template-columns:repeat(2,minmax(0,1fr));
-    gap:14px;
-  }
-  nav a{margin-left:10px}
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b09">
+<meta name="description" content="RONY TRADING WORLD - MD AMIT HASAN">
+<title>RONY TRADING WORLD | MD AMIT HASAN</title>
 
-@media(max-width:420px){
-  .assets{
-    grid-template-columns:repeat(2,minmax(0,1fr));
-    gap:10px;
-  }
-  .card{padding:20px 10px}
-  .card h3{font-size:17px}
-  .card p{font-size:12px}
-  .coin{font-size:36px}
-  header{padding:16px 4%}
-  .logo{font-size:13px}
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:#080b09;color:#f5f5f0;
+  font-family:Arial,sans-serif;
+  overflow-x:hidden;
 }
+header{
+  min-height:70px;padding:15px 6%;
+  display:flex;align-items:center;
+  justify-content:space-between;
+  background:#080b09;
+  border-bottom:1px solid #b99a4944;
+  position:sticky;top:0;z-index:10;
+}
+.logo{color:#e3c36b;font-size:19px;font-weight:bold}
+nav{display:flex;align-items:center;gap:20px}
+nav a{color:#ddd;text-decoration:none;font-size:13px}
+.lang{
+  background:#d8b65c;color:#080b09;
+  border:0;padding:9px 13px;
+  border-radius:5px;font-weight:bold;
+}
+.hero{
+  min-height:80vh;padding:50px 20px;
+  display:flex;flex-direction:column;
+  justify-content:center;align-items:center;
+  text-align:center;
+  background:radial-gradient(ellipse at center,#29452c66,transparent 65%);
+}
+.tag{color:#d8b65c;letter-spacing:4px;font-size:12px}
+h1{font-size:clamp(38px,8vw,78px);margin:25px 0}
+.gold{color:#d8b65c}
+.hero p{max-width:600px;color:#aaa;line-height:1.8}
+.btn{
+  display:inline-block;margin:12px 5px;
+  padding:13px 22px;border:1px solid #d8b65c;
+  border-radius:5px;text-decoration:none;
+  color:#d8b65c;font-size:12px;font-weight:bold;
+}
+.primary{background:#d8b65c;color:#080b09}
+section{padding:75px 6%}
+.heading{text-align:center;margin-bottom:38px}
+.heading h2{font-size:32px;color:#d8b65c}
+.heading p{color:#999;margin-top:12px;line-height:1.6}
+.assets{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:18px;
+}
+.card{
+  min-width:0;padding:28px 15px;
+  text-align:center;
+  background:linear-gradient(145deg,#18251b,#101411);
+  border:1px solid #b99a4955;
+  border-radius:13px;
+  transition:transform .3s,border-color .3s;
+}
+.card:hover{transform:translateY(-7px);border-color:#e3c36b}
+.coin{font-size:45px;margin-bottom:18px}
+.card h3{font-size:20px;color:#e3c36b;margin-bottom:12px}
+.card p{color:#bbb;font-size:14px;line-height:1.6}
+.status{color:#75d99a;font-size:12px;margin:13px 0}
+.about{
+  max-width:750px;margin:auto;text-align:center;
+  line-height:1.9;color:#bbb;
+}
+.about h2{color:#d8b65c;margin-bottom:20px}
+.about h3{color:#fff;margin-bottom:15px;font-size:25px}
+footer{
+  text-align:center;padding:30px 15px;
+  border-top:1px solid #b99a4933;
+  color:#888;font-size:13px;line-height:2;
+}
+.disclaimer{color:#999;font-size:11px;margin-top:12px}
+
+@media(max-width:800px){
+  .assets{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+}
+@media(max-width:480px){
+  header{padding:14px 4%;min-height:60px}
+  .logo{font-size:13px}
+  nav{gap:9px}
+  nav a{font-size:11px}
+  .lang{padding:8px;font-size:11px}
+  .hero{min-height:70vh}
+  h1{font-size:39px}
+  section{padding:55px 4%}
+  .heading h2{font-size:25px}
+  .assets{gap:10px}
+  .card{padding:21px 9px}
+  .coin{font-size:35px;margin-bottom:13px}
+  .card h3{font-size:16px}
+  .card p{font-size:12px}
+  .status{font-size:11px}
+  .btn{padding:11px 13px;font-size:11px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">RONY TRADING WORLD</div>
+  <nav>
+    <a href="#home" data-en="Home" data-bn="হোম">Home</a>
+    <a href="#markets" data-en="Markets" data-bn="মার্কেট">Markets</a>
+    <a href="#about" data-en="About" data-bn="পরিচিতি">About</a>
+    <button class="lang" id="languageBtn" onclick="toggleLanguage()">বাংলা</button>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="tag" data-en="WELCOME TO MY TRADING WORLD"
+       data-bn="আমার ট্রেডিং জগতে স্বাগতম">
+    WELCOME TO MY TRADING WORLD
+  </div>
+
+  <h1>TRADE THE <span class="gold">FUTURE</span></h1>
+
+  <p data-en="Explore Cryptocurrency and Precious Metals Markets with MD AMIT HASAN."
+     data-bn="MD AMIT HASAN-এর সঙ্গে ক্রিপ্টোকারেন্সি ও মূল্যবান ধাতুর মার্কেট সম্পর্কে জানুন।">
+    Explore Cryptocurrency and Precious Metals Markets with MD AMIT HASAN.
+  </p>
+
+  <div>
+    <a class="btn primary" href="#markets"
+       data-en="EXPLORE MARKETS" data-bn="মার্কেট দেখুন">
+       EXPLORE MARKETS
+    </a>
+    <a class="btn" href="#about"
+       data-en="ABOUT TRADER" data-bn="ট্রেডার পরিচিতি">
+       ABOUT TRADER
+    </a>
+  </div>
+</section>
+
+<section id="markets">
+  <div class="heading">
+    <h2 data-en="OUR MARKETS" data-bn="আমাদের মার্কেট">
+      OUR MARKETS
+    </h2>
+    <p data-en="Explore Digital Assets & Precious Metals"
+       data-bn="ডিজিটাল অ্যাসেট ও মূল্যবান ধাতু দেখুন">
+       Explore Digital Assets & Precious Metals
+    </p>
+  </div>
+
+  <div class="assets">
+
+    <div class="card">
+      <div class="coin">₿</div>
+      <h3>BITCOIN</h3>
+      <p>BTC / USDT</p>
+      <div class="status" data-en="Binance Market"
+           data-bn="Binance মার্কেট">Binance Market</div>
+      <a class="btn" target="_blank" rel="noopener"
+         href="https://www.binance.com/en/trade/BTC_USDT">
+         BUY / SELL
+      </a>
+    </div>
+
+    <div class="card">
+      <div class="coin">◆</div>
+      <h3>ETHEREUM</h3>
+      <p>ETH / USDT</p>
+      <div class="status" data-en="Binance Market"
+           data-bn="Binance মার্কেট">Binance Market</div>
+      <a class="btn" target="_blank" rel="noopener"
+         href="https://www.binance.com/en/trade/ETH_USDT">
+         BUY / SELL
+      </a>
+    </div>
+
+    <div class="card">
+      <div class="coin">🥇</div>
+      <h3>GOLD</h3>
+      <p>XAU / Gold</p>
+      <div class="status" data-en="Provider Link Pending"
+           data-bn="প্রোভাইডার লিংক বাকি">
+         Provider Link Pending
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="coin">🥈</div>
+      <h3>SILVER</h3>
+      <p>XAG / Silver</p>
+      <div class="status" data-en="Provider Link Pending"
+           data-bn="প্রোভাইডার লিংক বাকি">
+         Provider Link Pending
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="about">
+  <div class="about">
+    <h2 data-en="ABOUT THE TRADER" data-bn="ট্রেডার পরিচিতি">
+      ABOUT THE TRADER
+    </h2>
+    <h3>MD AMIT HASAN</h3>
+    <p data-en="Welcome to my personal trading portfolio. RONY TRADING WORLD is my digital platform for Cryptocurrency and Precious Metals market exploration."
+       data-bn="আমার ব্যক্তিগত ট্রেডিং পোর্টফোলিওতে স্বাগতম। RONY TRADING WORLD হলো ক্রিপ্টোকারেন্সি ও মূল্যবান ধাতুর মার্কেট নিয়ে আমার ডিজিটাল প্ল্যাটফর্ম।">
+       Welcome to my personal trading portfolio. RONY TRADING WORLD is my digital platform for Cryptocurrency and Precious Metals market exploration.
+    </p>
+    <a class="btn" target="_blank" rel="noopener"
+       href="https://www.binance.com/">
+       BINANCE EXCHANGE
+    </a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>© 2026 RONY TRADING WORLD</p>
+  <p>MD AMIT HASAN</p>
+  <p class="disclaimer">
+    Market information is for educational purposes only.
+    Trading involves risk.
+  </p>
+</footer>
+
+<script>
+let currentLanguage="en";
+
+function toggleLanguage(){
+  currentLanguage=currentLanguage==="en"?"bn":"en";
+
+  document.querySelectorAll("[data-en]").forEach(element=>{
+    element.textContent=element.dataset[currentLanguage];
+  });
+
+  document.documentElement.lang=currentLanguage;
+  document.getElementById("languageBtn").textContent=
+    currentLanguage==="en"?"বাংলা":"English";
+}
+</script>
+
+</body>
+</html>
